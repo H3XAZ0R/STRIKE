@@ -1,0 +1,16 @@
+PySide6
+opencv-python
+mediapipe
+numpy
+requests
+psutil
+SpeechRecognition
+pyttsx3
+pygame
+pyaudio
+ollama
+python-dotenv
+newsapi-python
+beautifulsoup4
+feedparser
+pillow

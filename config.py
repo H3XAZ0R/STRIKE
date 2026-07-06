@@ -1,0 +1,21 @@
+APP_NAME = "S.T.R.I.K.E"
+
+VERSION = "2.0"
+
+WINDOW_WIDTH = 1700
+WINDOW_HEIGHT = 950
+
+PRIMARY = "#00F5FF"
+SECONDARY = "#0099FF"
+
+BACKGROUND = "#050816"
+
+TEXT = "#D9FFFF"
+
+OLLAMA_MODEL = "mistral"
+
+OLLAMA_URL = "http://localhost:11434/api/chat"
+
+FPS = 30
+
+CAMERA_INDEX = 0
